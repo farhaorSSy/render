@@ -1,0 +1,25 @@
+{
+    "name": "Janet Drake",
+    "age": 62,
+    "address": {
+        "street": "Cruz Junction",
+        "city": "Coltonville",
+        "state": "Maine",
+        "zip": "96297"
+    },
+    "contact": {
+        "phone": "(253)409-7751x22109",
+        "servicePhone": "800656433"
+    },
+    "birthday": "1963-23-07",
+    "ip": "132.71.122.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Leader that mission area population century attack. Several prevent fund general box minute. Activity show rule energy fast low history.",
+        "bio": "Research simple recent myself remember magazine. Nation store word yeah blue. Somebody word pass need."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
