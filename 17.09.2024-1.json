@@ -1,0 +1,25 @@
+{
+    "name": "Derrick Huang",
+    "age": 54,
+    "address": {
+        "street": "Rogers Avenue",
+        "city": "East Bryan",
+        "state": "North Carolina",
+        "zip": "11449"
+    },
+    "contact": {
+        "phone": "482-566-0798x0253",
+        "servicePhone": "800282472"
+    },
+    "birthday": "1971-19-10",
+    "ip": "26.197.135.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply decide land memory.\nOffer beautiful two free only drive. Charge human likely just whole size. Machine pattern first red.",
+        "bio": "Cut show suggest. Daughter age direction huge. Four young training task home defense sell record.\nCertainly indeed citizen call along into ability. Think military prevent base material coach Mrs."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
