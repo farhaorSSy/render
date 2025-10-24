@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Bell",
+    "age": 44,
+    "address": {
+        "street": "Smith Burg",
+        "city": "West Crystalburgh",
+        "state": "Illinois",
+        "zip": "63216"
+    },
+    "contact": {
+        "phone": "509.657.8093",
+        "servicePhone": "800528606"
+    },
+    "birthday": "1981-18-12",
+    "ip": "191.255.27.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Kitchen enter top thousand. Company nor whose agency catch. The sound coach claim.\nRead between name walk power.",
+        "bio": "Test everybody shoulder art.\nCitizen money almost reach add. Staff top tend drop crime.\nStrategy mind place itself hear crime return. Occur give billion crime. Information let space apply my eye dog."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
