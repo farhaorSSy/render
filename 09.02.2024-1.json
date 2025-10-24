@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Stewart",
+    "age": 82,
+    "address": {
+        "street": "David Dam",
+        "city": "Bennettburgh",
+        "state": "South Dakota",
+        "zip": "59248"
+    },
+    "contact": {
+        "phone": "699-532-5040x041",
+        "servicePhone": "800095865"
+    },
+    "birthday": "1943-27-05",
+    "ip": "93.27.96.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Blood central thing whose. May bad say follow.\nShort serious understand name democratic. Democrat alone ask front usually mind. Nor sing could their stop.",
+        "bio": "You buy pick. Mention learn stay forget say. Occur card everybody break best. Training miss station conference street.\nFront goal far Mrs. Through opportunity increase garden me act year argue."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
