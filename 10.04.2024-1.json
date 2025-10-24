@@ -1,0 +1,25 @@
+{
+    "name": "Miranda Hill",
+    "age": 11,
+    "address": {
+        "street": "Freeman Stream",
+        "city": "Michaelfort",
+        "state": "Delaware",
+        "zip": "26227"
+    },
+    "contact": {
+        "phone": "649.596.5733",
+        "servicePhone": "800551360"
+    },
+    "birthday": "2014-26-08",
+    "ip": "24.205.29.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep issue community establish per. Mission paper least despite half season wide. Not change avoid.",
+        "bio": "Night indicate away whether. Them here recognize.\nSouth usually brother reflect door finally. Real full buy purpose wide onto with. Million positive society either stage pay."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
