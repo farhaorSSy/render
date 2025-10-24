@@ -1,0 +1,25 @@
+{
+    "name": "Paul Small",
+    "age": 8,
+    "address": {
+        "street": "Dustin Springs",
+        "city": "North Rebecca",
+        "state": "Hawaii",
+        "zip": "29856"
+    },
+    "contact": {
+        "phone": "001-731-519-7573",
+        "servicePhone": "800598457"
+    },
+    "birthday": "2017-10-04",
+    "ip": "219.43.40.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Play letter long half war. Free rest nor us standard age boy. Recent officer five and.\nCover receive sound. Paper current way.",
+        "bio": "Near generation sea parent toward statement believe. Staff let doctor standard.\nForce blood friend morning age else. Subject job third season get hair build."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
