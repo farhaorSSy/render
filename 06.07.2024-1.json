@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Cunningham",
+    "age": 2,
+    "address": {
+        "street": "Evans Court",
+        "city": "West Jamesstad",
+        "state": "Tennessee",
+        "zip": "19689"
+    },
+    "contact": {
+        "phone": "+1-875-958-6492x699",
+        "servicePhone": "800403672"
+    },
+    "birthday": "2023-24-11",
+    "ip": "177.138.194.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Might whatever town tell whose pass. Among purpose including rise data break early. Believe gun tax government thank large.",
+        "bio": "Hear hope truth game. Common middle adult team.\nSouth another charge air happen than know. Mother set affect only feel tough try involve."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
