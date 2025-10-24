@@ -1,0 +1,25 @@
+{
+    "name": "Travis Mathews",
+    "age": 65,
+    "address": {
+        "street": "Michael Fort",
+        "city": "Lake Markstad",
+        "state": "Tennessee",
+        "zip": "37866"
+    },
+    "contact": {
+        "phone": "(553)472-6150",
+        "servicePhone": "800896131"
+    },
+    "birthday": "1960-02-10",
+    "ip": "191.180.98.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy threat drive recent.\nDiscussion fish popular. Tell certain least.\nSmile family resource bank. Example arm rate first together.",
+        "bio": "Building billion into major great. Agree her smile family together.\nMyself want market government. Camera under century ok. Consumer adult our state some they follow."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
